@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* Chalkboard surfaces -- a real pub-quiz chalkboard, not a generic dark-mode gradient */
+  --color-board: #16241c;
+  --color-board-raised: #1f3327;
+  --color-board-card: #28402f;
+
+  /* Chalk + brass, not the near-black/acid-green default pairing */
+  --color-chalk: #f3f1e7;
+  --color-chalk-muted: #a9b8ac;
+  --color-gold: #d9a63e;
+  --color-gold-soft: #e8c97a;
+  --color-rust: #c1512e;
+  --color-rust-soft: #de8264;
+
+  --font-display: var(--font-kalam), cursive;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--color-board);
+  color: var(--color-chalk);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
