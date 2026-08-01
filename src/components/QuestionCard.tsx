@@ -43,7 +43,7 @@ export function QuestionCard({ question, selectedIndex, correctIndex, onSelect, 
               onClick={() => onSelect(index)}
               className={cn(
                 "rounded-lg border-2 px-5 py-4 text-left font-sans text-base transition-colors duration-150",
-                "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold",
+                "focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-gold",
                 !isRevealed &&
                   "border-board-card bg-board-raised text-chalk hover:border-gold/50 hover:bg-board-card disabled:opacity-60",
                 isRevealed && isCorrectOption && "border-gold bg-gold/15 text-gold-soft",
